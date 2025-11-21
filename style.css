@@ -1,0 +1,25 @@
+/* Body Background */
+body {
+    background-color: #e3f2fd !important;
+}
+
+/* Navbar  */
+.bg-dark,
+.navbar-dark {
+    background-color: #1565c0 !important;
+}
+
+/* Footer */
+footer.bg-dark {
+    background-color: #0d47a1 !important;
+}
+
+/* Card Title */
+.card-title {
+    color: #1565c0 !important;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
